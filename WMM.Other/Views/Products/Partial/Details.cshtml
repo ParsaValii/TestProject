@@ -1,0 +1,13 @@
+﻿@model ProductDashboardViewModel
+@{
+    var cards = new List<ProductDetailsCard>
+{
+ProductDetailsCard.Options,
+ProductDetailsCard.Events,
+};
+}
+
+<card-container cards="@cards.OfType<IConvertible>()">
+</card-container>
+
+@await Html.RenderModalsAsync()

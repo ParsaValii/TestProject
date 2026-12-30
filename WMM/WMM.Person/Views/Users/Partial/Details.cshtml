@@ -1,0 +1,17 @@
+﻿@model PersonDashboardViewModel
+@{
+    var cards = new List<PersonDetailsCard>
+{
+PersonDetailsCard.Options,
+};
+    if (Html.HasAccess(PermissionName.ChangeRoles) && Model.Selected?.IsEmployee == true)
+    {
+        cards.Add(PersonDetailsCard.RoleSelector);
+    }
+    cards.Add(PersonDetailsCard.Events);
+}
+
+<card-container cards="@cards.OfType<IConvertible>()">
+</card-container>
+
+@await Html.RenderModalsAsync()

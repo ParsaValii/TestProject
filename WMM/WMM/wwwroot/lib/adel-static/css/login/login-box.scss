@@ -1,0 +1,25 @@
+﻿@import "../bourbon.scss";
+
+$normal-img: "/images/img.jpg";
+$blurred-img: "/images/img-blur.jpg";
+
+body {
+    background-image: url($normal-img);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.blurred-bg {
+    background-image: url($blurred-img);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    @include background-image-with-color(rgba(255, 255, 255, 0.02), $blurred-img);
+}
+
+.box {
+    box-shadow: 0px 0px 47px 13px rgba(0,0,0,0.75);
+    box-sizing: border-box;
+}

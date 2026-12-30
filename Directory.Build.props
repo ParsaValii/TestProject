@@ -1,0 +1,26 @@
+<Project>
+	<PropertyGroup>
+		<LangVersion>Preview</LangVersion>
+    	<ImplicitUsings>true</ImplicitUsings>
+	    <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+	    <Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+        <Using Include="WMM.Common"/>
+        <Using Include="WMM.Person"/>
+        <Using Include="WMM.PlaceNS" />
+        <Using Include="WMM.ProductNS" />
+        <Using Include="WMM.TradeNS" />
+
+        <Using Include="Adel"/>
+        <Using Include="Adel.OfficeAction"/>
+        <Using Include="Adel.MessageNS"/>
+
+        <Using Include="Microsoft.EntityFrameworkCore"/>
+    </ItemGroup>
+
+	<PropertyGroup>
+		<WarningsAsErrors>Nullable</WarningsAsErrors>
+	</PropertyGroup>
+</Project>

@@ -1,0 +1,74 @@
+﻿@model PersonDashboardViewModel
+
+<card asp-for="@PersonDetailsCard.RoleSelector">
+    <form asp-action="@nameof(WMM.Person.IUsersController.ChangeRoles)" asp-controller="@Utils.GetControllerName(nameof(WMM.Person.IUsersController))" method="post" style="display:inline-block">
+        <div asp-validation-summary="All"></div>
+        <input asp-for="RoleSelector!.UserId" type="hidden" exact-name>
+        <div class="col-md-10" style="margin-bottom:20px">
+            <input asp-for="RoleSelector!.Filter">
+        </div>
+        <ul id="roles_list">
+            @for (var i = 0; i < Model.RoleSelector?.SelectingRoles.Count(); i++)
+            {
+                var selectingRole = Model.RoleSelector.SelectingRoles[i];
+
+                <div class="col-xl-3 col-lg-4 col-md-6 col-xs-12">
+                <li>
+                    <input asp-for="@Model.RoleSelector.SelectingRoles[i].RoleName" type="hidden" exact-name>
+                    <input asp-for="@Model.RoleSelector.SelectingRoles[i].Selected" exact-name />
+                        @selectingRole.RoleDisplayName
+                </li>
+                </div>
+            }
+        </ul>
+
+        <div class="col-md-10" style="margin-bottom:20px;margin-top:20px">
+            <input type="submit" class="btn btn-success" value="@SR["Save"]" />
+        </div>
+    </form>
+</card>
+
+<script>
+    make_ajax({
+        '@Url.Action(nameof(WMM.Person.IUsersController.ChangeRoles), "Users")': {
+        }
+    });
+
+    $('[name$=Filter]').on('change, keyup', function () {
+        var query = $(this).val();
+        $('#roles_list li').each(function (i, v) {
+            $(v).toggleClass('role-hide', $(v).text().indexOf(query) == -1);
+        });
+    });
+
+    $('[name^="RoleList.SelectingRoles"]').on('change', function () {
+        $(this).closest('li').attr('value', $(this).is(':checked'));
+    }).trigger('change');
+</script>
+
+<style>
+    .slider:focus {
+        outline: none;
+    }
+
+    #roles_list li {
+        transition: all cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.7s;
+    }
+
+    .role-hide {
+        opacity: 0.2;
+    }
+
+    #roles_list li[value=true] {
+        text-shadow: 0 0 5px #FFF, 0 0 10px #FFF, 0 0 15px #FFF, 0 0 20px #49ff18, 0 0 30px #49FF18, 0 0 40px #49FF18, 0 0 55px #49FF18, 0 0 75px #49ff18;
+    }
+
+    #RoleSelector form {
+        width: 100% !important;
+    }
+
+        #RoleSelector form ul {
+            list-style: none;
+            ;
+        }
+</style>

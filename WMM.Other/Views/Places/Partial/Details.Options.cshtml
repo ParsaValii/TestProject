@@ -1,0 +1,4 @@
+﻿@model PlaceDashboardViewModel
+<card asp-for="@PlaceDetailsCard.Options">
+    @(await Html.AddOfficeActionButtons<OptionsCardAttribute>(Model.Selected))
+</card>

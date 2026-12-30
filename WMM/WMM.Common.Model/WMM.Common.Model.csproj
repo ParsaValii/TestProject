@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net11.0</TargetFramework>
+		<AccelerateBuildsInVisualStudio>true</AccelerateBuildsInVisualStudio>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Adel" Version="1.2.*" />
+	</ItemGroup>
+
+	<!--<IgnoreInCIBuild>-->
+	<!--<ItemGroup>
+		<ProjectReference Include="..\..\Adel\Adel\Adel.csproj" />
+        <ProjectReference Include="..\..\Adel\Adel.Migrations\Adel.Migrations.csproj" />
+    </ItemGroup>-->
+	<!--</IgnoreInCIBuild>-->
+
+</Project>

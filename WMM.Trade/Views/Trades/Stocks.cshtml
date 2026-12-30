@@ -1,0 +1,35 @@
+﻿@model StocksViewModel
+
+<div class="table-responsive">
+    <table class="table table-bordered table-striped table-hover">
+        <thead>
+            <tr class="table-success">
+                <th scope="col">@Html.DisplayNameFor(_ => Model.Products.First().Product)</th>
+                @foreach (var depot in Model.Depots)
+                {
+                    <th scope="col">@depot.Name (@depot.Code)</th>
+                }
+                <th>@SR["Sum"]</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var row in Model.Products)
+            {
+                <tr>
+                    <th scope="row">@row.Product.Name (@row.Product.Code)</th>
+                    @foreach (var depot in Model.Depots)
+                    {
+                        <td>
+                            @row.AmountsByDepot.GetValueOrDefault(depot.Id)
+                            @row.Product.MeasurementUnit.GetDisplayName()
+                        </td>
+                    }
+                    <td>
+                        @row.AmountsByDepot.Values.Sum()
+                        @row.Product.MeasurementUnit.GetDisplayName()
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

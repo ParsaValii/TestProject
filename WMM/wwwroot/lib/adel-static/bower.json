@@ -1,0 +1,23 @@
+{
+  "name": "adel-static",
+  "authors": [
+    "Hamed Hasani <hmdhasani@hotmail.com>"
+  ],
+  "description": "Adel Static Files",
+  "main": "",
+  "license": "MIT",
+  "homepage": "",
+  "ignore": [
+    "docker/",
+    "/build.sh",
+    "/pre_build.sh",
+    "!configs/",
+    "BUILD_NUMBER.txt",
+    "buildDate.txt"
+  ],
+  "private": true,
+  "devDependencies": {
+    "mathsass": "^0.10.1",
+    "gojs": "^2.0.16"
+  }
+}

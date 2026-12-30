@@ -1,0 +1,224 @@
+{
+  "version": "1.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "offline-js@0.7.19",
+      "destination": "lib/offline-js"
+    },
+    {
+      "library": "jquery-contextmenu@2.8.0",
+      "destination": "lib/jquery-contextmenu/"
+    },
+    {
+      "library": "dragula@3.7.2",
+      "destination": "lib/dragula"
+    },
+    {
+      "library": "easy-countdown@2.2.0",
+      "destination": "lib/easy-countdown"
+    },
+    {
+      "provider": "unpkg",
+      "library": "@microsoft/signalr@6.0.8",
+      "destination": "lib/signalr"
+    },
+    {
+      "library": "animate.css@3.7.2",
+      "destination": "lib/animate.css"
+    },
+    {
+      "library": "jquery@3.5.1",
+      "destination": "lib/jquery"
+    },
+    {
+      "library": "jquery-ajax-unobtrusive@3.2.6",
+      "destination": "lib/jquery-ajax-unobtrusive/"
+    },
+    {
+      "library": "jquery-highlighttextarea@3.1.3",
+      "destination": "lib/jquery-highlighttextarea"
+    },
+    {
+      "library": "jquery-validation-unobtrusive@3.2.11",
+      "destination": "lib/jquery-validation-unobtrusive"
+    },
+    {
+      "library": "jsdiff@4.0.2",
+      "destination": "lib/jsdiff"
+    },
+    {
+      "library": "mark.js@8.11.1",
+      "destination": "lib/mark.js"
+    },
+    {
+      "library": "bootstrap-rtl@3.4.0",
+      "destination": "lib/bootstrap-rtl"
+    },
+    {
+      "library": "jqueryui@1.12.1",
+      "destination": "lib/jquery-ui"
+    },
+    {
+      "library": "jQuery-ui-Slider-Pips@1.11.4",
+      "destination": "lib/jquery-ui-slider-pips"
+    },
+    {
+      "library": "jspdf@1.5.3",
+      "destination": "lib/jspdf"
+    },
+    {
+      "library": "pdf.js@2.4.456",
+      "destination": "lib/pdf.js"
+    },
+    {
+      "library": "FileSaver.js@1.3.8",
+      "destination": "lib/file-saverjs",
+      "files": [
+        "FileSaver.js",
+        "FileSaver.min.js"
+      ]
+    },
+    {
+      "library": "twitter-bootstrap@4.5.0",
+      "destination": "lib/twitter-bootstrap"
+    },
+    {
+      "provider": "unpkg",
+      "library": "persian-date@1.1.0",
+      "destination": "lib/persian-date",
+      "files": [
+        "dist/persian-date.js",
+        "dist/persian-date.min.js"
+      ]
+    },
+    {
+      "provider": "unpkg",
+      "library": "persian-datepicker@1.2.0",
+      "destination": "lib/persian-datepicker",
+      "files": [
+        "dist/css/persian-datepicker.css",
+        "dist/css/persian-datepicker.min.css",
+        "dist/css/theme/persian-datepicker-dark.min.css",
+        "dist/js/persian-datepicker.js",
+        "dist/js/persian-datepicker.min.js"
+      ]
+    },
+    {
+      "provider": "filesystem",
+      "library": "lib/NumToPersian",
+      "destination": "lib/NumToPersian"
+    },
+    {
+      "library": "froala-editor@3.2.2",
+      "destination": "lib/froala-editor"
+    },
+    {
+      "library": "select2@4.0.13",
+      "destination": "lib/select2"
+    },
+    {
+      "library": "intro.js@3.4.0",
+      "destination": "lib/introjs"
+    },
+    {
+      "library": "gojs@2.1.52",
+      "destination": "lib/gojs"
+    },
+    {
+      "provider": "unpkg",
+      "library": "bourbon@7.2.0",
+      "destination": "lib\\bourbon"
+    },
+    {
+      "provider": "unpkg",
+      "library": "jquery-textfill@0.6.0",
+      "destination": "lib\\jquery-textfill"
+    },
+    {
+      "library": "popper.js@1.16.1", 
+      "destination": "lib\\popper.js",
+      "files": [
+        "umd/popper.js",
+        "umd/popper.min.js"
+      ]
+    },
+    {
+      "library": "bootstrap-growl@1.0.0",
+      "destination": "lib\\bootstrap-growl",
+      "files": [
+        "jquery.bootstrap-growl.js",
+        "jquery.bootstrap-growl.min.js"
+      ]
+    },
+    {
+      "provider": "unpkg",
+      "library": "jquery-validation@1.19.5",
+      "destination": "lib\\jquery-validation",
+      "files": [
+        "dist/jquery.validate.js",
+        "dist/jquery.validate.min.js"
+      ]
+    },
+    {
+      "library": "jquery.countdown@2.2.0",
+      "destination": "lib\\jquery.countdown",
+      "files": [
+        "jquery.countdown.js",
+        "jquery.countdown.min.js"
+      ]
+    },
+    {
+      "provider": "unpkg",
+      "library": "js-xlsx@0.8.22",
+      "destination": "lib\\js-xlsx",
+      "files": [
+        "dist/xlsx.core.min.js"
+      ]
+    },
+    {
+      "library": "TableExport@5.2.0",
+      "destination": "lib\\TableExport",
+      "files": [
+        "js/tableexport.js",
+        "js/tableexport.min.js"
+      ]
+    },
+    {
+      "provider": "unpkg",
+      "library": "table-dragger@1.0.3",
+      "destination": "lib\\table-dragger",
+      "files": [
+        "dist/table-dragger.js",
+        "dist/table-dragger.min.js"
+      ]
+    },
+    {
+      "library": "qrcodejs@1.0.0",
+      "destination": "lib\\qrcodejs",
+      "files": [
+        "qrcode.js",
+        "qrcode.min.js"
+      ]
+    },
+    {
+      "provider": "unpkg",
+      "library": "tiff.js@1.0.0",
+      "destination": "lib\\tiff.js",
+      "files": [
+        "tiff.js",
+        "tiff.min.js"
+      ]
+    },
+    {
+      "library": "startbootstrap-sb-admin@3.3.7",
+      "destination": "lib\\startbootstrap-sb-admin",
+      "files": [
+        "css/sb-admin.css",
+        "css/sb-admin-rtl.css",
+        "css/sb-admin.min.css",
+        "css/sb-admin-rtl.min.css"
+      ]
+    }
+  ]
+}

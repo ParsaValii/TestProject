@@ -1,0 +1,11 @@
+﻿@model ProductDashboardViewModel
+
+<table rich-table="RichTable" has-detail="true" columns="
+    @nameof(Product.Name),
+    @nameof(Product.Code),
+    @nameof(Product.MeasurementUnit),
+    @nameof(Product.LifeCycle),
+    @nameof(Product.CreationTime),
+    @nameof(Product.CreationEvent).@nameof(Product.CreationEvent.Creator),
+    ">
+</table>

@@ -1,0 +1,134 @@
+﻿$light_orange_color: #c36b13;
+
+body {
+    color: white;
+    padding: 0;
+    margin: 0;
+    background-position: bottom;
+}
+
+a {
+    color: black !important;
+}
+
+a:hover {
+    color: black !important;
+}
+
+.dntCaptcha a {
+    color: white !important;
+}
+
+a.btn-success {
+    color: white !important;
+}
+
+a.btn-success:hover {
+    color: white !important;
+}
+
+.box {
+    width: 500px;
+}
+
+input, select {
+    text-align: center;
+    max-width: 300px;
+}
+
+input {
+    opacity: 0.4;
+}
+
+input#OccurrenceAddress {
+    max-width: 500px;
+}
+
+input:not([type="submit"]) {
+    display: block !important;
+}
+
+button {
+    background-color: rgba(255, 255, 255, 0.4) !important;
+    opacity: 1;
+    border: none !important;
+    min-width: 120px;
+}
+
+.text-danger {
+    color: yellow !important;
+}
+
+.modal .text-danger {
+    color: red !important;
+}
+
+li {
+    list-style-type: none;
+}
+
+div {
+    border: 0px solid red;
+}
+
+.seprator {
+    margin: 3vh 73px;
+    box-shadow: 0px 0px 5px 1px rgba(255,255,255,0.6);
+}
+
+.vertical-center {
+    min-height: 100%; /* Fallback for browsers do NOT support vh unit */
+    min-height: 100vh; /* These two lines are counted as one :-)       */
+    display: flex;
+    align-items: center;
+}
+
+.root {
+    background-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 14px !important;
+}
+
+.blurred-bg ul {
+    padding: 0;
+}
+
+.blurred-bg span > span {
+    padding: 0 0 0 0;
+}
+
+.blurred-bg {
+    background-position: bottom;
+    background-image: linear-gradient(0deg, rgb(12 128 183 / 32%), rgba(9, 116, 116, 0.46)), url(/images/img-blur.jpg) !important;
+}
+
+.public-request-holder {
+    width: 70%;
+}
+
+.login-link {
+    width: 40% !important;
+    height: 35px !important;
+    background-color: white !important;
+    opacity: 0.4 !important;
+}
+
+.select2-results__option--highlighted {
+    background-color: #00f !important;
+}
+
+.select2-results__option[aria-selected="true"]:hover {
+    background-color: #c58317 !important;
+}
+
+.form-check input.form-check-input {
+    margin-right: -10px !important;
+}
+
+.logo-img-title {
+    margin: -22px auto;
+}

@@ -1,0 +1,11 @@
+﻿@model UnitOfMeasureDashboardViewModel
+<card asp-for="@UnitOfMeasureDetailsCard.Events" is-table="true">
+    <table class="table table-no-border">
+        <tbody>
+            @foreach (IOfficeActionEvent item in Model.Selected!.Events.AsNotNull().OrderByDescending(e => e.CreationTime))
+        {
+            @Html.DisplayFor(modelItem => item)
+        }
+    </tbody>
+</table>
+</card>

@@ -1,0 +1,7 @@
+﻿@import "../bourbon.scss";
+@import "../../../../css/vars.scss";
+
+@mixin not-finalized() {
+    background-color: #ffd100;
+    color: black;
+}

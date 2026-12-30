@@ -1,0 +1,17 @@
+﻿@import "../../../../css/vars.scss";
+
+body {
+    height: $a4_height;
+    width: $a4_width;
+}
+
+@media print {
+    /*    body {
+        height: unset;
+        width: unset;
+    }
+
+*/ @page {
+        size: A4;
+    }
+}

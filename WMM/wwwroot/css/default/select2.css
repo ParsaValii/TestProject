@@ -1,0 +1,96 @@
+.select2-search__field {
+  max-width: unset;
+}
+
+.select2-hidden-accessible + .form-control-feedback {
+  right: 277px !important;
+}
+
+.select2-selection:not(.select2-selection--multiple) {
+  height: calc(2.7225rem + 2px) !important;
+}
+
+.select2-selection__arrow {
+  top: 4px !important;
+}
+
+.select2-selection__rendered {
+  line-height: 2.89rem !important;
+  padding-right: 16px !important;
+}
+
+.select2-dropdown {
+  background-color: #333;
+  color: white;
+  padding: 0 2px 4px 2px;
+}
+
+.select2-results__option[aria-selected=true] {
+  background-color: #5a5a5a !important;
+}
+
+.select2-search--dropdown {
+  margin-bottom: 6px;
+}
+.select2-search--dropdown:after {
+  content: "\f002";
+  font-family: "Font Awesome 5 pro";
+  font-size: 1.34rem;
+  position: absolute;
+  top: 5px;
+  left: 7px;
+  color: #00928c;
+  background-color: white;
+  border-radius: 0;
+  padding: 3px 7px 3px;
+}
+
+.select2-results {
+  margin: 0 5px;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+  padding: 0px;
+}
+
+.select2-results__option--highlighted, .select2-results__option[aria-selected=true]:hover {
+  background-color: #00928c !important;
+  border-radius: 0px;
+}
+
+.select2-search input {
+  font-family: unset;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+  color: #656563;
+  font-size: 1.21rem;
+}
+
+.select2-selection__rendered {
+  font-size: 1.21rem;
+}
+
+.popover-filter-legal-person {
+  z-index: 2;
+}
+
+.select2-container {
+  font-size: 1.21rem;
+}
+
+.select2-search input {
+  border-radius: 0;
+}
+
+.filter-object-select-dropdown {
+  width: 239px !important;
+  left: -50px !important;
+}
+
+.select2-search--dropdown:after {
+  background: transparent;
+}
+/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImRlZmF1bHQvc2VsZWN0Mi5zY3NzIiwiLi4vLi4vLi4vY3NzL3ZhcnMuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFHQTtFQUNJOzs7QUFHSjtFQUNJOzs7QUFHSjtFQUNJOzs7QUFHSjtFQUNJOzs7QUFHSjtFQUNJO0VBQ0E7OztBQUdKO0VBQ0k7RUFDQTtFQUNBOzs7QUFHSjtFQUNJOzs7QUFHSjtFQUNJOztBQUVBO0VBQ0k7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0EsT0N4Q087RUR5Q1A7RUFDQTtFQUNBOzs7QUFJUjtFQUNJOzs7QUFHSjtFQUNJOzs7QUFHSjtFQUNJO0VBQ0E7OztBQUdKO0VBQ0k7OztBQUdKO0VBQ0k7RUFDQTs7O0FBR0o7RUFDSTs7O0FBR0o7RUFDSTs7O0FBR0o7RUFDSTs7O0FBR0o7RUFDSTs7O0FBR0o7RUFDSTtFQUNBOzs7QUFHSjtFQUNJIiwiZmlsZSI6ImRlZmF1bHQvc2VsZWN0Mi5jc3MiLCJzb3VyY2VzQ29udGVudCI6WyJAaW1wb3J0IFwiLi4vYm91cmJvbi5zY3NzXCI7XHJcbkBpbXBvcnQgXCIuLi8uLi8uLi8uLi9jc3MvdmFycy5zY3NzXCI7XHJcblxyXG4uc2VsZWN0Mi1zZWFyY2hfX2ZpZWxkIHtcclxuICAgIG1heC13aWR0aDogdW5zZXQ7XHJcbn1cclxuXHJcbi5zZWxlY3QyLWhpZGRlbi1hY2Nlc3NpYmxlICsgLmZvcm0tY29udHJvbC1mZWVkYmFjayB7XHJcbiAgICByaWdodDogMjc3cHggIWltcG9ydGFudDtcclxufVxyXG5cclxuLnNlbGVjdDItc2VsZWN0aW9uOm5vdCguc2VsZWN0Mi1zZWxlY3Rpb24tLW11bHRpcGxlKSB7XHJcbiAgICBoZWlnaHQ6IGNhbGMoMi43MjI1cmVtICsgMnB4KSAhaW1wb3J0YW50O1xyXG59XHJcblxyXG4uc2VsZWN0Mi1zZWxlY3Rpb25fX2Fycm93IHtcclxuICAgIHRvcDogNHB4ICFpbXBvcnRhbnQ7XHJcbn1cclxuXHJcbi5zZWxlY3QyLXNlbGVjdGlvbl9fcmVuZGVyZWQge1xyXG4gICAgbGluZS1oZWlnaHQ6IDIuODlyZW0gIWltcG9ydGFudDtcclxuICAgIHBhZGRpbmctcmlnaHQ6IDE2cHggIWltcG9ydGFudDtcclxufVxyXG5cclxuLnNlbGVjdDItZHJvcGRvd24ge1xyXG4gICAgYmFja2dyb3VuZC1jb2xvcjogIzMzMztcclxuICAgIGNvbG9yOiB3aGl0ZTtcclxuICAgIHBhZGRpbmc6IDAgMnB4IDRweCAycHg7XHJcbn1cclxuXHJcbi5zZWxlY3QyLXJlc3VsdHNfX29wdGlvblthcmlhLXNlbGVjdGVkPXRydWVdIHtcclxuICAgIGJhY2tncm91bmQtY29sb3I6ICM1YTVhNWEgIWltcG9ydGFudDtcclxufVxyXG5cclxuLnNlbGVjdDItc2VhcmNoLS1kcm9wZG93biB7XHJcbiAgICBtYXJnaW4tYm90dG9tOiA2cHg7XHJcblxyXG4gICAgJjphZnRlciB7XHJcbiAgICAgICAgY29udGVudDogXCJcXGYwMDJcIjtcclxuICAgICAgICBmb250LWZhbWlseTogXCJGb250IEF3ZXNvbWUgNSBwcm9cIjtcclxuICAgICAgICBmb250LXNpemU6IDEuMzRyZW07XHJcbiAgICAgICAgcG9zaXRpb246IGFic29sdXRlO1xyXG4gICAgICAgIHRvcDogNXB4O1xyXG4gICAgICAgIGxlZnQ6IDdweDtcclxuICAgICAgICBjb2xvcjogJHRoZW1lX2NvbG9yMjtcclxuICAgICAgICBiYWNrZ3JvdW5kLWNvbG9yOiB3aGl0ZTtcclxuICAgICAgICBib3JkZXItcmFkaXVzOiAwO1xyXG4gICAgICAgIHBhZGRpbmc6IDNweCA3cHggM3B4O1xyXG4gICAgfVxyXG59XHJcblxyXG4uc2VsZWN0Mi1yZXN1bHRzIHtcclxuICAgIG1hcmdpbjogMCA1cHg7XHJcbn1cclxuXHJcbi5zZWxlY3QyLWNvbnRhaW5lci0tZGVmYXVsdCAuc2VsZWN0Mi1zZWxlY3Rpb24tLW11bHRpcGxlIC5zZWxlY3QyLXNlbGVjdGlvbl9fY2hvaWNlIHtcclxuICAgIHBhZGRpbmc6IDBweDtcclxufVxyXG5cclxuLnNlbGVjdDItcmVzdWx0c19fb3B0aW9uLS1oaWdobGlnaHRlZCwgLnNlbGVjdDItcmVzdWx0c19fb3B0aW9uW2FyaWEtc2VsZWN0ZWQ9dHJ1ZV06aG92ZXIge1xyXG4gICAgYmFja2dyb3VuZC1jb2xvcjogJHRoZW1lX2NvbG9yMiAhaW1wb3J0YW50O1xyXG4gICAgYm9yZGVyLXJhZGl1czogMHB4O1xyXG59XHJcblxyXG4uc2VsZWN0Mi1zZWFyY2ggaW5wdXQge1xyXG4gICAgZm9udC1mYW1pbHk6IHVuc2V0O1xyXG59XHJcblxyXG4uc2VsZWN0Mi1jb250YWluZXItLWRlZmF1bHQgLnNlbGVjdDItc2VsZWN0aW9uLS1zaW5nbGUgLnNlbGVjdDItc2VsZWN0aW9uX19wbGFjZWhvbGRlciB7XHJcbiAgICBjb2xvcjogIzY1NjU2MztcclxuICAgIGZvbnQtc2l6ZTogMS4yMXJlbTtcclxufVxyXG5cclxuLnNlbGVjdDItc2VsZWN0aW9uX19yZW5kZXJlZCB7XHJcbiAgICBmb250LXNpemU6IDEuMjFyZW07XHJcbn1cclxuXHJcbi5wb3BvdmVyLWZpbHRlci1sZWdhbC1wZXJzb24ge1xyXG4gICAgei1pbmRleDogMjtcclxufVxyXG5cclxuLnNlbGVjdDItY29udGFpbmVyIHtcclxuICAgIGZvbnQtc2l6ZTogMS4yMXJlbTtcclxufVxyXG5cclxuLnNlbGVjdDItc2VhcmNoIGlucHV0IHtcclxuICAgIGJvcmRlci1yYWRpdXM6IDA7XHJcbn1cclxuXHJcbi5maWx0ZXItb2JqZWN0LXNlbGVjdC1kcm9wZG93biB7XHJcbiAgICB3aWR0aDogMjM5cHggIWltcG9ydGFudDtcclxuICAgIGxlZnQ6IC01MHB4ICFpbXBvcnRhbnQ7XHJcbn1cclxuXHJcbi5zZWxlY3QyLXNlYXJjaC0tZHJvcGRvd246YWZ0ZXIge1xyXG4gICAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7XHJcbn1cclxuIiwi77u/QGltcG9ydCBcIi4uL2xpYi9hZGVsLXN0YXRpYy9jc3MvdmFycy5zY3NzXCI7XHJcblxyXG4kdG9wYmFyX2JhY2tncm91bmRfY29sb3I6ICMyMzIzMjM7XHJcbiR0aGVtZV9jb2xvcjE6ICNlM2UzZTI7XHJcbiR0aGVtZV9jb2xvcjI6ICMwMDkyOGM7XHJcbiR0aGVtZV9jb2xvcjJfZGFyazogJHRoZW1lX2dyZWVuX2Rhcms7XHJcbiR0aGVtZV9jb2xvcjJfZGFya2VyOiAkdGhlbWVfZ3JlZW5fZGFya2VyO1xyXG5cclxuJHNpZGViYXJfaXRlbXNfYm9yZGVyX2NvbG9yOiAjZDRkNGQ0O1xyXG4kc2lkZWJhcl90ZXh0X2NvbG9yOiBibGFjaztcclxuJHNpZGViYXJfYnVsbGV0X2NvbG9yOiAkc2lkZWJhcl9pdGVtc19ib3JkZXJfY29sb3I7XHJcbiRzdGFnZV9iYWNrZ3JvdWQ6ICM1NzU2NTY7XHJcbiRzdGFnZV9ob3Zlcl9jb2xvcjogIzEwODQ1YztcclxuXHJcbiRmaWx0ZXJfcG9wb3Zlcl9iYWNrZ3JvdW5kX2NvbG9yOiAkdG9wYmFyX2JhY2tncm91bmRfY29sb3I7XHJcblxyXG4kcmljaF9jYWxlbmRhcl9ib3JkZXJfY29sb3I6ICM4MTgxODE7Il19 */
+
+/*# sourceMappingURL=select2.css.map */

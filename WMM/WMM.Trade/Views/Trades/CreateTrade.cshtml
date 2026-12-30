@@ -1,0 +1,71 @@
+﻿@model CreateTradeViewModel
+
+<form asp-action="@nameof(TradesController.CreateTrade)">
+    <form-ui asp-for="@Model" />
+</form>
+
+
+@Html.Script(@<script>
+    var stockUrl = '@Url.Action(nameof(TradesController.GetProductStock))';
+    var availableStockLabel = '@SR["AvailableStock"]';
+
+    function refresh_stock(item) {
+        var depotId = $('select[name="@nameof(Model.DepotId)"]').val();
+        var productId = item.find('select[name$=".@nameof(CreateTradeViewModel.CreateTradeProductAssignment.ProductId)"]').val();
+        var amount = item.find('input[name$=".@nameof(CreateTradeViewModel.CreateTradeProductAssignment.Amount)"]');
+
+        item.find('.stock-info').fade_out_and_remove();
+
+        if (!productId || !depotId) {
+            return;
+        }
+
+        $.get(stockUrl, { productId: productId, depotId: depotId }, function(data) {
+            var stock = data && data.amount != null ? data.amount : 0;
+            amount.after('<span class="stock-info text-muted small">' + availableStockLabel + ': ' + stock + '</span>');
+            item.find('.stock-info').hide().fadeIn();
+        });
+    }
+
+    $('.dynamic-list-container[name="@nameof(Model.Products)"]').on('dynamic-list:init-add', function(_, lastItem, newItem, isAdd) {
+    var item = newItem || lastItem;
+    item.find('.measurement-unit').remove();
+    item.find('.stock-info').remove();
+
+    item.find('select[name$=".@nameof(CreateTradeViewModel.CreateTradeProductAssignment.ProductId)"]').on('change', function(event) {
+        var item = $(this).closest('.dynamic-list-item');
+
+        item.find('.measurement-unit').fade_out_and_remove();
+
+        var id = $(this).val();
+        if (!id) {
+            refresh_stock(item);
+            return;
+        }
+
+        var data = get_select2_data(this);
+        var measurementUnit = data.@(System.Text.Json.JsonNamingPolicy.CamelCase.ConvertName(nameof(CreateTradeViewModel.CreateTradeProductAssignment.GetProductIdsResultItem.UnitOfMeasureName)));
+
+        var amount = item.find('input[name$=".@nameof(CreateTradeViewModel.CreateTradeProductAssignment.Amount)"]');
+        amount.after('<span class="measurement-unit">' + measurementUnit + '</span>');
+        item.find('.measurement-unit').hide().fadeIn();
+
+        refresh_stock(item);
+        });
+    });
+
+    $('select[name="@nameof(Model.DepotId)"]').on('change', function() {
+        $('.dynamic-list-container[name="@nameof(Model.Products)"]').find('.dynamic-list-item:not(.hidden)').each(function() {
+            refresh_stock($(this));
+        });
+    });
+</script>)
+
+<style>
+.measurement-unit {
+  margin: 0 10px;
+}
+.stock-info {
+  margin: 0 10px;
+}
+</style>

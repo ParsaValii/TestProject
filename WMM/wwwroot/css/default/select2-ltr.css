@@ -1,0 +1,18 @@
+.layout-ltr .select2-hidden-accessible + .form-control-feedback {
+  right: unset !important;
+  left: 277px !important;
+}
+.layout-ltr .select2-selection__rendered {
+  padding-right: unset !important;
+  padding-left: 16px !important;
+}
+.layout-ltr .select2-search--dropdown:after {
+  left: unset;
+  right: 7px;
+}
+.layout-ltr .filter-object-select-dropdown {
+  left: -8px !important;
+}
+/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImRlZmF1bHQvc2VsZWN0Mi1sdHIuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFJSTtFQUNJO0VBQ0E7O0FBR0o7RUFDSTtFQUNBOztBQUlBO0VBQ0k7RUFDQTs7QUFJUjtFQUNJIiwiZmlsZSI6ImRlZmF1bHQvc2VsZWN0Mi1sdHIuY3NzIiwic291cmNlc0NvbnRlbnQiOlsiQGltcG9ydCBcIi4uL2JvdXJib24uc2Nzc1wiO1xyXG5AaW1wb3J0IFwiLi4vLi4vLi4vLi4vY3NzL3ZhcnMuc2Nzc1wiO1xyXG5cclxuLmxheW91dC1sdHIge1xyXG4gICAgLnNlbGVjdDItaGlkZGVuLWFjY2Vzc2libGUgKyAuZm9ybS1jb250cm9sLWZlZWRiYWNrIHtcclxuICAgICAgICByaWdodDogdW5zZXQgIWltcG9ydGFudDtcclxuICAgICAgICBsZWZ0OiAyNzdweCAhaW1wb3J0YW50O1xyXG4gICAgfVxyXG5cclxuICAgIC5zZWxlY3QyLXNlbGVjdGlvbl9fcmVuZGVyZWQge1xyXG4gICAgICAgIHBhZGRpbmctcmlnaHQ6IHVuc2V0ICFpbXBvcnRhbnQ7XHJcbiAgICAgICAgcGFkZGluZy1sZWZ0OiAxNnB4ICFpbXBvcnRhbnQ7XHJcbiAgICB9XHJcblxyXG4gICAgLnNlbGVjdDItc2VhcmNoLS1kcm9wZG93biB7XHJcbiAgICAgICAgJjphZnRlciB7XHJcbiAgICAgICAgICAgIGxlZnQ6IHVuc2V0O1xyXG4gICAgICAgICAgICByaWdodDogN3B4O1xyXG4gICAgICAgIH1cclxuICAgIH1cclxuXHJcbiAgICAuZmlsdGVyLW9iamVjdC1zZWxlY3QtZHJvcGRvd24ge1xyXG4gICAgICAgIGxlZnQ6IC04cHggIWltcG9ydGFudDtcclxuICAgIH1cclxufVxyXG4iXX0= */
+
+/*# sourceMappingURL=select2-ltr.css.map */

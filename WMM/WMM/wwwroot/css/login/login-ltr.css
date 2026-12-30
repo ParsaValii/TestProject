@@ -1,0 +1,9 @@
+.layout-ltr .login-layout #login_form label[for=RememberMe] {
+  padding: 0 0 0 20px;
+}
+.layout-ltr .login-layout #login_form .checkbox {
+  margin-right: unset;
+}
+/*# sourceMappingURL=data:application/json;charset=utf8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbImxvZ2luL2xvZ2luLWx0ci5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUdZO0VBQ0k7O0FBR0o7RUFDSSIsImZpbGUiOiJsb2dpbi9sb2dpbi1sdHIuY3NzIiwic291cmNlc0NvbnRlbnQiOlsiLmxheW91dC1sdHIge1xyXG4gICAgLmxvZ2luLWxheW91dCB7XHJcbiAgICAgICAgI2xvZ2luX2Zvcm0ge1xyXG4gICAgICAgICAgICBsYWJlbFtmb3I9XCJSZW1lbWJlck1lXCJdIHtcclxuICAgICAgICAgICAgICAgIHBhZGRpbmc6IDAgMCAwIDIwcHg7XHJcbiAgICAgICAgICAgIH1cclxuXHJcbiAgICAgICAgICAgIC5jaGVja2JveCB7XHJcbiAgICAgICAgICAgICAgICBtYXJnaW4tcmlnaHQ6IHVuc2V0O1xyXG4gICAgICAgICAgICB9XHJcbiAgICAgICAgfVxyXG4gICAgfVxyXG59XHJcbiJdfQ== */
+
+/*# sourceMappingURL=login-ltr.css.map */

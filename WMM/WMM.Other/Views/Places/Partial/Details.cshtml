@@ -1,0 +1,13 @@
+﻿@model PlaceDashboardViewModel
+@{
+    var cards = new List<PlaceDetailsCard>
+{
+PlaceDetailsCard.Options,
+PlaceDetailsCard.Events,
+};
+}
+
+<card-container cards="@cards.OfType<IConvertible>()">
+</card-container>
+
+@await Html.RenderModalsAsync()

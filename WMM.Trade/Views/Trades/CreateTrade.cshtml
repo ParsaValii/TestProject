@@ -1,0 +1,37 @@
+﻿@model CreateTradeViewModel
+
+<form asp-action="@nameof(TradesController.CreateTrade)">
+    <form-ui asp-for="@Model" />
+</form>
+
+
+@Html.Script(@<script>
+    $('.dynamic-list-container[name="@nameof(Model.Products)"]').on('dynamic-list:init-add', function(_, lastItem, newItem, isAdd) {
+    var item = newItem || lastItem;
+    item.find('.measurement-unit').remove();
+
+    item.find('select[name$=".@nameof(CreateTradeViewModel.CreateTradeProductAssignment.ProductId)"]').on('change', function(event) {
+        var item = $(this).closest('.dynamic-list-item');
+
+        item.find('.measurement-unit').fade_out_and_remove();
+
+        var id = $(this).val();
+        if (!id) {
+            return;
+        }
+
+        var data = get_select2_data(this);
+        var measurementUnit = data.@(System.Text.Json.JsonNamingPolicy.CamelCase.ConvertName(nameof(CreateTradeViewModel.CreateTradeProductAssignment.GetProductIdsResultItem.MeasurementUnit)));
+
+        var amount = item.find('input[name$="].@nameof(CreateTradeViewModel.CreateTradeProductAssignment.Amount)"]');
+        amount.after('<span class="measurement-unit">' + measurementUnit + '</span>');
+        item.find('.measurement-unit').hide().fadeIn();
+        });
+    });
+</script>)
+
+<style>
+.measurement-unit {
+  margin: 0 10px;
+}
+</style>

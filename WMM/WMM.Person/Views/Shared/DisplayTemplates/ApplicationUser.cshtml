@@ -1,0 +1,9 @@
+@model ApplicationUser
+@if (Model != null)
+{
+    var noBadge = ViewData.TryGetBoolValue("NoBadge");
+    var badgeClass = noBadge ? "" : "badge badge-" + (Model.IsEmployee ? "info" : Model is NaturalPerson ? "success" : "primary");
+    <a asp-action="@nameof(UsersController.SeePerson)" asp-controller="@Utils.GetControllerName(nameof(UsersController))" asp-route-id="@Model.Id" class="@badgeClass person">
+        @Html.DisplayFor(a => Model.DisplayName)
+    </a>
+}

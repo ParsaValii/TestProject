@@ -1,0 +1,5 @@
+{
+  "project": "WMM.Migrations",
+  "startupProject": "WMM",
+  "context": "ApplicationDbContext"
+}

@@ -1,0 +1,23 @@
+﻿@model CreateNaturalPersonViewModel
+
+<form asp-action="@nameof(UsersController.CreateNaturalPerson)">
+    <div asp-validation-summary="All"></div>
+
+    <form-group asp-for="NationalCode" disabled="@(Model.IsEdit ? "disabled" :null)"></form-group>
+    <form-group asp-for="FirstName"></form-group>
+    <form-group asp-for="LastName"></form-group>
+    <form-group asp-for="FatherName"></form-group>
+    <form-group asp-for="BirthCertificateNumber"></form-group>
+    <form-group asp-for="BirthCertificateIssuePlace"></form-group>
+    <form-group asp-for="BirthDate"></form-group>
+    <form-group asp-for="Gender"></form-group>
+    <form-group asp-for="IsEmployee"></form-group>
+
+    <partial name="Partial/CreateApplicationUser" model="@Model" />
+
+    <div class="form-group row">
+        <div class="col-md-offset-2 col-md-10">
+            <button type="submit" class="btn btn-success">@SR["Register"]</button>
+        </div>
+    </div>
+</form>

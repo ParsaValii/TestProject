@@ -1,0 +1,9 @@
+﻿@model PlaceDashboardViewModel
+
+<table rich-table="RichTable" has-detail="true" columns="
+       @nameof(Place.Name),
+       @nameof(Place.Code),
+       @nameof(Place.Type),
+       @nameof(Place.Parent),
+">
+</table>

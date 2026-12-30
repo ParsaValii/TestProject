@@ -1,0 +1,18 @@
+﻿@model CreateApplicationUserViewModel
+
+<input asp-for="Id" type="hidden">
+
+<form-group asp-for="EconomicNumber"></form-group>
+<form-group asp-for="Province"></form-group>
+<form-group asp-for="City"></form-group>
+<form-group asp-for="Address"></form-group>
+<form-group asp-for="PostalCode"></form-group>
+<form-group asp-for="LandlinePhoneNumber"></form-group>
+<form-group asp-for="Email"></form-group>
+<form-group asp-for="PhoneNumber"></form-group>
+
+@if (!Model.IsEdit)
+{
+    <form-group asp-for="Password"></form-group>
+    <form-group asp-for="ConfirmPassword"></form-group>
+}

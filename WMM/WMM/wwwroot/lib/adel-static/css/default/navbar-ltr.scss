@@ -1,0 +1,222 @@
+﻿@import "../bourbon.scss";
+@import "../../../../css/vars.scss";
+
+.layout-ltr {
+    @media (min-width: 768px) {
+        .side-nav {
+            left: 0;
+            right: auto;
+            margin-left: 0;
+        }
+
+        .navbar-nav {
+            float: left;
+        }
+    }
+
+    .logo-title-img-topbar {
+        padding-right: unset;
+        width: 45vw;
+        max-width: 350px;
+        min-width: 250px;
+    }
+
+    .topbar-home-link {
+        margin-right: unset;
+        margin-left: 1vw;
+    }
+
+    .logo-title-img-topbar-english {
+        left: unset;
+        right: 0;
+        margin-right: 10px;
+        margin-left: 70px;
+    }
+
+    .logo-title-img-topbar-english img {
+        width: 22vw;
+        max-width: 261px;
+        min-width: 150px;
+    }
+
+    .side-nav li.sub-item {
+        padding-right: unset;
+        padding-left: 20px;
+
+        a {
+            margin: 0 0 0 -20px;
+            padding-left: 53px;
+            padding-right: 0px;
+        }
+    }
+
+    @media (min-width: 768px) {
+        #wrapper.minimized {
+            nav.navbar ul.side-nav {
+                button.navbar-slider {
+                    margin-right: unset;
+                    margin-left: -20px;
+
+                    i {
+                        padding-right: unset;
+                        padding-left: 4px;
+                    }
+                }
+
+                span.search-group {
+                    button[name=search] {
+                        margin-right: unset;
+                        margin-left: 9px;
+                    }
+                }
+
+                i.fold-icon {
+                    padding: 9px 14px 2px;
+                }
+
+                .sidebar-toggle-btn .fa-angle-double-right {
+                    display: inline-block;
+                    margin-left: 25px;
+                    position: absolute;
+                    bottom: 15px;
+                }
+
+                .sidebar-toggle-btn .fa-angle-double-left {
+                    display: none;
+                }
+            }
+
+            #page-wrapper {
+                padding-right: unset;
+                padding-left: 65px;
+            }
+        }
+
+        #wrapper:not(.minimized) {
+            .sidebar-toggle-btn .fa-angle-double-right {
+                display: none;
+            }
+
+            .sidebar-toggle-btn .fa-angle-double-left {
+                display: inline-block;
+                float: right;
+                margin-right: 10px;
+                margin-top: 20px;
+            }
+        }
+    }
+
+    .sidebar-toggle-btn {
+        border-left-color: unset;
+        border-left-width: unset;
+        border-left-style: unset;
+        border-right-color: transparent;
+        border-right-width: 4px;
+        border-right-style: solid;
+    }
+
+    .sidebar-toggle-btn:hover {
+        border-left-color: unset;
+        border-right-color: $theme_color2;
+    }
+
+    .side-nav li > i.nav-item-icon {
+        padding-right: 8px;
+        padding-left: 9px;
+        /*margin-top: 12px;*/
+    }
+
+    .side-nav li ul li a {
+        margin-right: unset;
+        margin-left: 20px;
+    }
+
+    .side-nav li .fold-icon {
+        left: unset;
+        right: 0;
+    }
+
+    .side-nav li.content-item {
+        span {
+            border-right: unset;
+            border-left: solid $sidebar_bullet_color 2px;
+            margin-right: unset;
+            margin-left: 46px;
+        }
+
+        a::before {
+            padding-left: unset;
+            padding-right: 7px;
+        }
+
+        &.for-rich-table-group {
+            span {
+                margin-right: unset;
+                margin-left: 32px;
+            }
+        }
+    }
+
+    .navbar-toggle {
+        float: left;
+        margin-right: unset;
+        margin-left: $container_padding;
+    }
+
+    .dropdown-menu {
+        left: auto;
+        right: 0px;
+        float: left;
+        text-align: left;
+    }
+
+    .logout-button {
+        text-align: left;
+    }
+
+    .search-box {
+        padding: 5px 0 5px 15px;
+        /*margin: 10px 0px 10px 22px !important;*/
+    }
+
+    .nav-item a.no-href + .fold-icon {
+        text-align: right;
+    }
+
+    .nav-item-icon.fa-retweet:before {
+        margin-right: unset;
+        margin-left: -2px;
+    }
+
+    .nav-item-icon.fa-user-plus:before {
+        margin-right: unset;
+        margin-left: -5px;
+    }
+
+
+    .nav-item-icon.fa-user-cog:before {
+        margin-right: unset;
+        margin-left: -5px;
+    }
+
+    .nav-item-icon.fa-tags:before {
+        margin-right: unset;
+        margin-left: -5px;
+    }
+
+    .search-btn {
+        margin: 5px 0 5px -2px;
+    }
+
+    .top-nav {
+        .login-btn {
+            padding: 10px 31px;
+            margin-top: 75px;
+        }
+    }
+
+    .logo-img-topbar {
+        margin-left: 0px;
+        margin-right: -17px;
+    }
+}

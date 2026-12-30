@@ -1,0 +1,17 @@
+{
+  "directory": "wwwroot/lib",
+  "registry": {
+    "search": [
+      "http://172.16.123.8:8080/artifactory/api/bower/iais-bower",
+      "https://raw.githubusercontent.com/bower/components/1.0.0"
+    ]
+  },
+  "resolvers": [
+    "bower-art-resolver"
+  ],
+  "ignoredDependencies": [
+    "font-awesome",
+    "bootstrap",
+    "jquery"
+  ]
+}

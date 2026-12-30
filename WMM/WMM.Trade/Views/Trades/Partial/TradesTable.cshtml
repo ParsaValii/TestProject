@@ -1,0 +1,10 @@
+﻿@model TradeDashboardViewModel
+
+<table rich-table="RichTable" has-detail="true" columns="
+    @nameof(Trade.Serial),
+       @nameof(Trade.TradeType),
+       @nameof(Trade.Depot),
+       @nameof(Trade.CreationTime),
+       @nameof(Trade.CreationEvent).@nameof(Trade.CreationEvent.Creator),
+">
+</table>

@@ -1,0 +1,25 @@
+﻿@model TradeDashboardViewModel
+<card asp-for="@TradeDetailsCard.Products" is-table="true">
+    <table class="table table-bordered table-striped table-hover">
+        <thead>
+            <tr>
+                <td>@SR["Index"]</td>
+                <th>@Html.DisplayNameFor(_ => Model.Selected!.PresentsTradeProductAssignment.First().Product)</th>
+                <th>@Html.DisplayNameFor(_ => Model.Selected!.PresentsTradeProductAssignment.First().Amount)</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var (item, index) in Model.Selected!.PresentsTradeProductAssignment.WithIndex(1))
+            {
+                <tr>
+                    <td>@index</td>
+                    <td>@Html.DisplayFor(modelItem => item.Product)</td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Amount)
+                        @Html.DisplayFor(modelItem => item.Product.UnitOfMeasure)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</card>

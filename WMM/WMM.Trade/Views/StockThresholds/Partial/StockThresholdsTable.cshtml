@@ -1,0 +1,9 @@
+﻿@model StockThresholdDashboardViewModel
+
+<table rich-table="RichTable" has-detail="true" columns="
+    @nameof(StockThreshold.Product),
+    @nameof(StockThreshold.Depot),
+    @nameof(StockThreshold.Receiver),
+    @nameof(StockThreshold.MinAmount),
+    ">
+</table>

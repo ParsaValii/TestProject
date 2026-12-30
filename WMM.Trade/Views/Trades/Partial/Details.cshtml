@@ -1,0 +1,14 @@
+﻿@model TradeDashboardViewModel
+@{
+    var cards = new List<TradeDetailsCard>
+{
+TradeDetailsCard.Options,
+TradeDetailsCard.Products,
+TradeDetailsCard.Events,
+};
+}
+
+<card-container cards="@cards.OfType<IConvertible>()">
+</card-container>
+
+@await Html.RenderModalsAsync()

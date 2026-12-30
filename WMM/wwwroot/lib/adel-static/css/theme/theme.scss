@@ -1,0 +1,756 @@
+﻿@import "../../../../css/vars.scss";
+
+@mixin apply_theme( $theme_color1, $theme_color2, $theme_green, $theme_green_dark, $theme_green_darker, $filter_popover_background_color, $theme_color2_darker, $topbar_background_color, $stage_hover_color, $theme_red, $theme_blue, $theme_teal, $sidebar_bullet_color, $sidebar_text_color, $theme_color2_dark, $theme_color2_light, $theme_color2_dense ) {
+    .badge-success {
+        background-color: $theme_green;
+    }
+
+    .badge-success[href]:hover {
+        background-color: $theme_green_dark !important;
+    }
+
+    .btn-success {
+        background-color: $theme_green;
+        border-color: $theme_green;
+    }
+
+    .btn-success:focus,
+    .btn-success:hover {
+        background-color: $theme_green_dark;
+        border-color: $theme_green_dark;
+    }
+
+    .btn-success:active {
+        background-color: $theme_green_darker !important;
+        border-color: $theme_green_darker !important;
+    }
+
+    .panel-green > .panel-heading {
+        background-color: $theme_green;
+        border-color: $theme_green;
+    }
+
+    .filter-popover {
+        background-color: $filter_popover_background_color;
+    }
+
+    .filter-popover.top > .arrow::after {
+        border-top-color: $filter_popover_background_color;
+    }
+
+    .filter-popover button {
+        background-color: $theme_color2;
+    }
+    /*    .page-item.active .page-link {
+        background-color: $theme_color2;
+    }*/
+    .datepicker-plot-area .datepicker-day-view .table-days td.selected span,
+    .datepicker-plot-area .datepicker-year-view .year-item.selected,
+    .datepicker-plot-area .datepicker-month-view .month-item.selected {
+        /*background-color: $theme_color2 !important;*/
+    }
+
+    .datepicker-plot-area .datepicker-day-view .table-days td.selected span,
+    .datepicker-plot-area .datepicker-year-view .year-item.selected,
+    .datepicker-plot-area .datepicker-month-view .month-item.selected {
+        background-color: $theme_color2;
+    }
+
+    .rich-calendar {
+        td .show-more-calendar-item {
+            background-color: $theme_color2 !important;
+        }
+    }
+
+    ul#stages {
+        li {
+            span:nth-child(1) {
+                color: $topbar_background_color;
+            }
+        }
+
+        li.done {
+            &::after,
+            &::before {
+                background: $theme_green;
+            }
+
+            &:hover::before,
+            &:hover::after {
+                background-color: $stage_hover_color;
+            }
+
+            span:nth-child(1) {
+                color: black;
+            }
+        }
+
+        li.active {
+            &::after,
+            &::before {
+                background: $theme_blue;
+            }
+
+            span:nth-child(1) {
+                color: black;
+            }
+        }
+    }
+
+    .bar-success td:first-child::before {
+        background-color: $theme_green;
+    }
+
+    .glyphicon.success {
+        color: $theme_green;
+    }
+
+    .glyphicon.danger {
+        color: $theme_red;
+    }
+
+    .fa.success {
+        color: $theme_green;
+    }
+
+    .fa.danger {
+        color: $theme_red;
+    }
+
+    @media screen and (max-width: $break_width) {
+        .side-nav .navbar-toggle {
+            background-color: $theme_color2 !important;
+        }
+    }
+
+    .side-nav {
+        background-color: $theme_color1;
+    }
+
+    .side-nav li {
+        border-top-color: $sidebar_items_border_color;
+    }
+
+    .side-nav li:last-child {
+        border-bottom-color: $sidebar_items_border_color;
+    }
+
+    .side-nav {
+        li > a,
+        .search-indicator span:nth-child(4) {
+            color: $sidebar_text_color !important;
+        }
+    }
+
+    .side-nav li.active {
+        background-color: $theme_color2 !important;
+    }
+
+    .side-nav li.nav-item {
+        &:hover,
+        &:focus-within {
+            background-color: $theme_color2 !important;
+        }
+    }
+
+    .side-nav li:nth-child(1),
+    .side-nav li:nth-child(2),
+    .side-nav li:nth-child(3):not(.nav-item) {
+        background: $theme_color1;
+    }
+
+    .side-nav .side-nav li:nth-child(3):not(.nav-item, .content-mode-off) {
+        &:hover,
+        &:focus-within {
+            background: $theme_color1 !important;
+        }
+    }
+
+    .side-nav li.sub-item {
+        border-color: $sidebar_bullet_color;
+    }
+
+    .side-nav li.content-item {
+        span {
+            border-right-color: $sidebar_bullet_color;
+        }
+
+        a::before {
+            color: $sidebar_bullet_color;
+        }
+    }
+
+    li.sub-item + li.content-item {
+        border-top-color: $sidebar_bullet_color !important;
+    }
+
+    .content-item.active {
+        background-color: $theme_color2 !important;
+    }
+
+    .search-box {
+        background-color: $theme_color2;
+
+        &:hover {
+            box-shadow: 0 0 27px 4px rgba($theme_color2, 0.08), 0 0 18px 2px rgba($theme_color2, 0.18), 0 0 7px 1px rgba($theme_color2, 0.35);
+            border-color: rgba($theme_color2_dense, 0.1);
+        }
+
+        &:focus-visible,
+        &:focus {
+            box-shadow: 0 0 27px 6px rgba($theme_color2, 0.32), 0 0 20px 4px rgba($theme_color2, 0.47), 0 0 15px 2px rgba($theme_color2, 0.74), 0 0 5px 0px rgba($theme_color2, 1);
+            border-color: rgba($theme_color2_dense, 0.16);
+        }
+    }
+
+    .pagination > .active {
+        background-color: $theme_color2;
+    }
+
+    .item-in-calendar {
+        background-color: $theme_color2 !important;
+    }
+
+    .item-in-calendar span {
+        background-color: $theme_color2 !important;
+    }
+
+    .rich-calendar {
+        .month-item,
+        .year-item {
+            background-color: $theme_color2 !important;
+        }
+
+        .month-item:hover,
+        .year-item:hover {
+            background-color: $theme_color2_darker !important;
+        }
+    }
+
+    .rich-table-settings-panel.settings-mode .rich-table-settings-btn {
+        background-color: $theme_color2;
+    }
+
+    .select2-results__option--highlighted,
+    .select2-results__option[aria-selected="true"]:hover {
+        background-color: $theme_color2 !important;
+    }
+
+    .filter-popover .search-box-filter-popover {
+        background-color: $theme_color2;
+    }
+
+    .size-slider .ui-slider-handle,
+    .size-slider .ui-slider-range,
+    .size-slider .ui-slider-pip[class*="ui-slider-pip-selected"] .ui-slider-line,
+    .size-slider .ui-slider-pip.ui-slider-pip-inrange .ui-slider-line {
+        background-color: $theme_color2;
+    }
+
+    .table-count.badge {
+        background-color: $theme_color2;
+    }
+
+    .select2-search--dropdown {
+        &:after {
+            color: $theme_color2;
+        }
+    }
+
+    .rich-table-settings-card.settings-mode {
+        .rich-table-settings-btn {
+            background-color: $theme_color2;
+        }
+    }
+
+    .side-nav {
+        .sidebar-toggle-btn {
+            background-color: $theme_color1;
+        }
+
+        .show-ellipsised-btn {
+            color: $theme_color2;
+        }
+
+        .sidebar-toggle-btn:hover {
+            border-left-color: $theme_color2;
+
+            .icon {
+                color: $theme_color2 !important;
+            }
+        }
+    }
+
+    .live-chat {
+        .chat-session,
+        .chat-sessions-history {
+            header {
+                background: $theme_color2;
+            }
+
+            .chat-session-row.active {
+                border-right: 5px solid $theme_color2;
+            }
+
+            .chat-message-row {
+                .chat-message {
+                    background-color: $theme_color2_light;
+                }
+            }
+
+            .chat-form {
+                .btn {
+                    background-color: $theme_color2;
+                }
+            }
+        }
+    }
+
+    .chat-btn {
+        background-color: $theme_color2;
+    }
+
+    @keyframes chage_color {
+        50% {
+            background: $theme_color2_light;
+        }
+    }
+
+    .busy-indicator {
+        border-color: $theme_color2;
+    }
+
+    .profile {
+        background-color: $theme_color2;
+    }
+
+    .contact-profile {
+        background-color: $theme_color2;
+    }
+
+    .message-input {
+        button {
+            background-color: $theme_color2;
+        }
+    }
+
+    .contacts {
+        .contact.active {
+            border-left: 5px solid $theme_color2;
+        }
+    }
+
+    #image_gallery_modal,
+    #axZm_zoomContainer {
+        .bookmark {
+            color: $theme_color2;
+        }
+
+        .axZmThumbSlider > li {
+            .slider-bookmark {
+                color: $theme_color2;
+            }
+        }
+    }
+
+    [data-gallery].bookmarked img {
+        border-color: $theme_color2;
+    }
+
+    .font-size-item {
+        background-color: $theme_color2;
+    }
+
+    .table-header-colored table[rich-table-name],
+    table.table-header-colored {
+        thead tr {
+            background: rgba($theme_color2, 0.19);
+        }
+    }
+
+    .table-header-colored {
+        .pagination .page-item:not(.active) {
+            background: rgba($theme_color2, 0.19);
+        }
+
+        .pagination .page-item:hover:not(.active):not(.more):not(.disabled) {
+            background: rgba($theme_color2, 0.6);
+        }
+    }
+
+    .table-header-colored2 table[rich-table-name],
+    table.table-header-colored2 {
+        thead tr {
+            background: $theme_color2;
+        }
+    }
+
+    .table-header-colored2 {
+        table[rich-table-name] {
+            thead tr {
+                background: $theme_color2;
+            }
+        }
+
+        .pagination .page-item {
+            background: $theme_color2;
+            color: #f1f1f1;
+
+            a.page-link {
+                color: #f1f1f1;
+            }
+        }
+
+        .pagination .page-item:hover:not(.active):not(.more):not(.disabled) {
+            background: rgba($theme_color2_dark, 0.7);
+        }
+
+        .pagination .page-item.active {
+            background-color: $theme_color2_dark;
+        }
+    }
+
+    .option-slider {
+        .ui-slider-handle {
+            background: $theme_color2;
+        }
+    }
+
+    .side-nav {
+        .glyphicon-chevron-down-anm::before,
+        .glyphicon-chevron-down-anm::after,
+        .glyphicon-chevron-up-anm::before,
+        .glyphicon-chevron-up-anm::after {
+            background-color: $theme_color2;
+        }
+
+        .glyphicon-chevron-down-anm:hover,
+        .glyphicon-chevron-up-anm:hover {
+            &:before,
+            &:after {
+                background-color: black !important;
+            }
+        }
+
+        li:hover {
+            .glyphicon-chevron-down-anm::before,
+            .glyphicon-chevron-down-anm::after,
+            .glyphicon-chevron-up-anm::before,
+            .glyphicon-chevron-up-anm::after {
+                background-color: $theme_color1;
+            }
+        }
+
+        li.active {
+            .glyphicon-chevron-down-anm::before,
+            .glyphicon-chevron-down-anm::after,
+            .glyphicon-chevron-up-anm::before,
+            .glyphicon-chevron-up-anm::after {
+                background-color: $theme_color1;
+            }
+
+            .glyphicon-chevron-down-anm:hover,
+            .glyphicon-chevron-up-anm:hover {
+                &:before,
+                &:after {
+                    background-color: black !important;
+                }
+            }
+        }
+
+        li.nav-item > .nav-item-icon {
+            color: $theme_color2;
+        }
+
+        li.nav-item {
+            &:hover,
+            li:focus-within,
+            &.active {
+                .nav-item-icon,
+                a {
+                    color: $theme_color1 !important;
+                }
+            }
+        }
+
+        li.content-item {
+            a::before,
+            span:not(.content-item-title) {
+                color: $theme_color2;
+                border-right-color: $theme_color2;
+            }
+        }
+
+        li.content-item.active,
+        li.content-item:hover {
+            a::before,
+            span:not(.content-item-title) {
+                color: #ededed;
+                border-right-color: #ededed;
+            }
+        }
+
+        .sidebar-toggle-btn {
+            .icon {
+                color: $theme_color2;
+            }
+        }
+    }
+
+    body[data-side-bar-has-image="true"] .nav-item.content-item:hover {
+        background: $theme_color2 !important;
+    }
+
+    body [data-side-bar-has-image="true"] li.content-mode-off:hover {
+        background: $theme_color2 !important;
+    }
+
+    body[data-side-bar-has-image="true"] {
+        .side-nav li.sub-item:hover {
+            background-color: $theme_color2 !important;
+        }
+
+        .side-nav[style*="/sea.jpg"] {
+            .search-box {
+                background-color: $theme_color2;
+            }
+        }
+    }
+
+    .context-menu-item > i {
+        color: $theme_color2 !important;
+    }
+
+    .context-menu-submenu:after {
+        border-left-color: $theme_color2;
+    }
+
+    @keyframes light-switch-delay {
+        0% {
+            background-color: #7d7777;
+            box-shadow: 0 0 0.45em transparent, 0 0 0.55em transparent, 0 0 0.65em transparent, 0 0 0.8em transparent, 0 0 0.9em 0.1em transparent;
+        }
+
+        35% {
+            background-color: $theme_color2;
+            box-shadow: 0 0 0.45em $theme_color2, 0 0 0.55em $theme_color2, 0 0 0.65em $theme_color2, 0 0 0.8em $theme_color2, 0 0 0.9em 0.1em $theme_color2;
+        }
+
+        70% {
+            background-color: #7d7777;
+            box-shadow: 0 0 0.45em transparent, 0 0 0.55em transparent, 0 0 0.65em transparent, 0 0 0.8em transparent, 0 0 0.9em 0.1em transparent;
+        }
+
+        100% {
+            background-color: #7d7777;
+            box-shadow: 0 0 0.45em transparent, 0 0 0.55em transparent, 0 0 0.65em transparent, 0 0 0.8em transparent, 0 0 0.9em 0.1em transparent;
+        }
+    }
+
+    .page-title-header > .title-icon {
+        color: $theme_color2;
+    }
+
+    .theme-color-2 {
+        color: $theme_color2 !important;
+    }
+
+    .content-item .card-icon {
+        color: $theme_color2;
+    }
+
+    .side-nav li.content-mode-off {
+        color: $theme_color2 !important;
+
+        &:hover {
+            background-color: $theme_color2 !important;
+        }
+    }
+
+    .input-theme-border {
+        border-color: rgba($theme_color2, 0.39);
+
+        &:focus {
+            border-color: rgba($theme_color2, 0.59);
+            box-shadow: 0 0 0 0.2rem rgba($theme_color2, 0.27);
+        }
+    }
+
+    .background-color-theme-light-50 {
+        background: lighten($theme_color2_light, 50%);
+    }
+
+    .background-color-theme-50 {
+        background: lighten($theme_color2, 50%);
+    }
+
+    .background-color-theme-dark-50 {
+        background: lighten($theme_color2_dark, 50%);
+    }
+
+    .color-theme-a39 {
+        color: rgba($theme_color2, 0.39);
+    }
+
+    .background-color-dark {
+        background: $theme_color2_darker;
+
+        &:hover {
+            background: darken($theme_color2_darker, 5%);
+        }
+    }
+
+    body[data-side-bar-has-image="true"] .side-nav li.sub-item:hover {
+        background-color: $theme_color2 !important;
+    }
+
+    .rich-calendar {
+        .datepicker-plot-area {
+            width: 100%;
+            background-color: $theme_color2_darker;
+
+            .datepicker-navigator .pwt-btn-next,
+            .datepicker-navigator .pwt-btn-switch,
+            .datepicker-navigator .pwt-btn-prev,
+            .datepicker-day-view .month-grid-box .header .header-row-cell {
+                background-color: $theme_color2_darker;
+            }
+        }
+
+        .table-days {
+            border-color: $theme_color2_darker;
+        }
+
+        .table-days tr td {
+            border-color: $theme_color2_darker;
+        }
+
+        .table-days tr td > span:first-child {
+            background-color: $theme_color2_darker !important;
+        }
+
+        .datepicker-day-view .table-days td .alter-calendar-day {
+            color: $theme_color2_darker !important;
+        }
+    }
+
+    .dynamic-list-container:not(.no-background) > .dynamic-list-items > .dynamic-list-item {
+        background: rgba($theme_color2, 0.05);
+        border-color: rgba($theme_color2, 0.16);
+
+        .dynamic-list-index {
+            background: lighten($theme_color2, 30%);
+        }
+    }
+}
+
+@mixin apply_dark_theme( $theme_color1, $theme_color2, $theme_green, $theme_green_dark, $theme_green_darker, $filter_popover_background_color, $theme_color2_darker, $topbar_background_color, $stage_hover_color, $theme_red, $theme_blue, $theme_teal, $sidebar_bullet_color, $sidebar_text_color, $theme_color2_dark ) {
+    .side-nav {
+        .search-box {
+            background-color: rgba($theme_color2, 0.5);
+
+            &:focus {
+                background-color: $theme_color2;
+            }
+        }
+
+        li > a,
+        i.fold-icon,
+        .search-indicator span:last-child {
+            color: #d2d2d2 !important;
+        }
+
+        li.sub-item > a {
+            color: #eeeeee !important;
+        }
+
+        .glyphicon-chevron-down-anm:hover,
+        .glyphicon-chevron-up-anm:hover {
+            &:before,
+            &:after {
+                background-color: white !important;
+            }
+        }
+
+        li.sub-item {
+            background-color: #212121;
+            border-color: transparent;
+        }
+
+        li.content-item {
+            background-color: #131313;
+        }
+
+        li.sub-item + li.content-item {
+            border-top-color: transparent !important;
+        }
+
+        .show-ellipsised-btn:hover {
+            color: black;
+        }
+
+        li.content-item a::before,
+        li.content-item span:not(.content-item-title) {
+            color: $theme_color2;
+            border-right-color: $theme_color2;
+        }
+
+        li:hover > a,
+        li:hover > .nav-item-icon,
+        li:focus-within > a,
+        li:focus-within > .nav-item-icon,
+        li.active > a,
+        .side-nav li.active > .nav-item-icon {
+            color: black !important;
+        }
+
+        li.nav-item {
+            &:hover,
+            &:focus-within,
+            &.active {
+                .nav-item-icon {
+                    color: black !important;
+                }
+            }
+        }
+
+        li {
+            border-top-color: transparent;
+        }
+
+        li:last-child {
+            border-bottom-color: transparent;
+        }
+
+        li.content-item.active,
+        li.content-item:hover {
+            a::before,
+            span:not(.content-item-title) {
+                color: #131313;
+                border-right-color: #131313;
+            }
+        }
+
+        & {
+            scrollbar-color: $theme_color1 #c1c1c1;
+        }
+
+        &::-webkit-scrollbar-track {
+            background: $theme_color1;
+        }
+
+        .content-item.active .card-icon {
+            color: #131313;
+        }
+
+        .content-item:hover .card-icon {
+            color: #131313;
+        }
+
+        li.content-mode-off:hover {
+            i {
+                color: $theme_color1;
+            }
+        }
+    }
+}

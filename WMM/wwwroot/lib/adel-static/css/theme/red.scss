@@ -1,0 +1,19 @@
+﻿@import "../bourbon.scss";
+@import "../../../../css/vars.scss";
+
+
+@import "theme.scss";
+
+$theme_color2: #c61313;
+$theme_color2_dark: #890a0a;
+$theme_color2_darker: #440707;
+$theme_color2_light: #c6131321;
+$theme_color2_dense: #ff0000;
+
+@include apply_theme($theme_color1, $theme_color2, $theme_green, $theme_green_dark, $theme_green_darker, $filter_popover_background_color, $theme_color2_darker, $topbar_background_color,$stage_hover_color,$theme_red,$theme_blue,$theme_teal,$sidebar_bullet_color, $sidebar_text_color,$theme_color2_dark, $theme_color2_light, $theme_color2_dense);
+
+body[data-side-bar-brightness-mode="dark"] {
+    $theme_color1_dark: #333333;
+    @include apply_theme($theme_color1_dark, $theme_color2, $theme_green, $theme_green_dark, $theme_green_darker, $filter_popover_background_color, $theme_color2_darker, $topbar_background_color,$stage_hover_color,$theme_red,$theme_blue,$theme_teal,$sidebar_bullet_color, $sidebar_text_color,$theme_color2_dark, $theme_color2_light, $theme_color2_dense);
+    @include apply_dark_theme($theme_color1_dark, $theme_color2, $theme_green, $theme_green_dark, $theme_green_darker, $filter_popover_background_color, $theme_color2_darker, $topbar_background_color,$stage_hover_color,$theme_red,$theme_blue,$theme_teal,$sidebar_bullet_color, $sidebar_text_color,$theme_color2_dark);
+}

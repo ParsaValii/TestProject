@@ -1,0 +1,13 @@
+﻿.layout-ltr {
+    .login-layout {
+        #login_form {
+            label[for="RememberMe"] {
+                padding: 0 0 0 20px;
+            }
+
+            .checkbox {
+                margin-right: unset;
+            }
+        }
+    }
+}

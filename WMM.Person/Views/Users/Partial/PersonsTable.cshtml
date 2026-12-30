@@ -1,0 +1,12 @@
+﻿@model PersonDashboardViewModel
+
+<table rich-table="RichTable" has-detail="true" sample="Sample" columns="
+    @nameof(ApplicationUser.DisplayName),
+       @nameof(ApplicationUser.DisplayId),
+       @nameof(ApplicationUser.PhoneNumber),
+       @nameof(ApplicationUser.EconomicNumber),
+       @nameof(ApplicationUser.Province),
+       @nameof(ApplicationUser.City),
+       @nameof(ApplicationUser.Address),
+">
+</table>

@@ -1,0 +1,64 @@
+﻿@import "../../../../css/vars.scss";
+
+@font-face {
+    font-family: "MitraBold";
+    src: url(../../lib/adel-static/fonts/BMitraBold.ttf);
+}
+
+@font-face {
+    font-family: "Mitra";
+    src: url(../../lib/adel-static/fonts/BMitra.ttf);
+}
+
+html {
+    direction: rtl;
+}
+
+body {
+    font-family: MitraBold, sans-serif !important;
+    font-size: 12px;
+    display: table;
+    padding: 0;
+    height: 100%;
+    margin: $letters_margin;
+}
+
+body.embed {
+    font-size: 16px;
+}
+
+@media print {
+    @page {
+        margin: $letters_margin;
+    }
+}
+
+table {
+    width: 100%;
+}
+
+table,
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.table-no-border,
+.table-no-border td {
+    border: 1px solid transparent;
+    padding: 0;
+}
+
+td {
+    padding: 2mm;
+}
+
+.normal-text {
+    font-size: 15px;
+    font-family: Mitra, sans-serif !important;
+}
+
+.focus-text {
+    font-family: MitraBold, sans-serif !important;
+    font-size: 17px;
+}

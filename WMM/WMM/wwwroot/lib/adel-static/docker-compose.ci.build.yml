@@ -1,0 +1,9 @@
+version: '3'
+
+services:
+  ci-build:
+    image: aspcore-build
+    volumes:
+      - .:/src
+    working_dir: /src
+    command: /bin/bash -c "touch adel-static-$version.tar.gz && (dotnet restore -s 127.0.0.1 || true) && tar -czf adel-static-$version.tar.gz . --exclude=./*.gz  && curl -unuget-publisher:]}:SVH*3_FGw -XPUT $artifactory_url/iais-bower/adel-static/adel-static-$version -T adel-static-$version.tar.gz && curl -unuget-publisher:]}:SVH*3_FGw -XPUT $artifactory_url/api/storage/iais-bower/adel-static/adel-static-$version?properties=bower.name=adel-static\;bower.version=$version"

@@ -1,0 +1,13 @@
+﻿@model UnitOfMeasureDashboardViewModel
+@{
+    var cards = new List<UnitOfMeasureDetailsCard>
+{
+UnitOfMeasureDetailsCard.Options,
+UnitOfMeasureDetailsCard.Events,
+};
+}
+
+<card-container cards="@cards.OfType<IConvertible>()">
+</card-container>
+
+@await Html.RenderModalsAsync()

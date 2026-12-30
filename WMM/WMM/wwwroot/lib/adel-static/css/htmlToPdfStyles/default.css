@@ -1,0 +1,14 @@
+﻿table, td, th {
+    border: 1px solid #000000;
+    border-collapse: collapse;
+    direction: rtl;
+}
+
+p {
+    text-align: right;
+    direction: rtl;
+}
+
+body {
+    direction: rtl;
+}

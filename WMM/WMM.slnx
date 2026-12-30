@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".filenesting.json" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="WMM.Trade/WMM.Trade.csproj" />
+  <Project Path="WMM/WMM.csproj" DefaultStartup="true" />
+  <Project Path="WMM.Common.Model/WMM.Common.Model.csproj" />
+  <Project Path="WMM.Common.Utils/WMM.Common.Utils.csproj" />
+  <Project Path="WMM.Migrations/WMM.Migrations.csproj" />
+  <Project Path="WMM.Model/WMM.Model.csproj" />
+  <Project Path="WMM.Other/WMM.Other.csproj" />
+  <Project Path="WMM.Person/WMM.Person.csproj" />
+</Solution>

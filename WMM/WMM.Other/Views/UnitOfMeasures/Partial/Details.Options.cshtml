@@ -1,0 +1,4 @@
+﻿@model UnitOfMeasureDashboardViewModel
+<card asp-for="@UnitOfMeasureDetailsCard.Options">
+    @(await Html.AddOfficeActionButtons<OptionsCardAttribute>(Model.Selected))
+</card>

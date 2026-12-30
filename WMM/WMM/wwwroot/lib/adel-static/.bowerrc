@@ -1,0 +1,6 @@
+{
+  "registry": "http://ronak.iais.ir/artifactory/api/bower/iais-bower",
+  "resolvers": [
+    "bower-art-resolver"
+  ]
+}

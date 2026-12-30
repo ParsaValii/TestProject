@@ -1,0 +1,1 @@
+{"version":3,"sources":["default/app.scss","default/app.scss"],"names":[],"mappings":"AAAA;EACI,cAAA;EACA,gBAAA;EACA,aAAA;ACCJ;AACA,yXAAyX","file":"app.css","sourcesContent":[".logo-img-sidebar {\r\n    display: block;\r\n    margin: 8px auto;\r\n    height: 129px;\r\n}\r\n",".logo-img-sidebar {\r\n    display: block;\r\n    margin: 8px auto;\r\n    height: 129px;\r\n}\r\n"]}
